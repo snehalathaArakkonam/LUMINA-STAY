@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  /* Luxury Gold Accents */
+  --color-gold-50: #fefdf8;
+  --color-gold-100: #fdfae7;
+  --color-gold-200: #f7eda9;
+  --color-gold-300: #e2c974;
+  --color-gold-400: #d4ab4c;
+  --color-gold-500: #bfa15f; /* Deep Luxurious Satin Gold */
+  --color-gold-600: #a38247;
+  --color-gold-700: #806132;
+  --color-gold-800: #614624;
+  --color-gold-900: #46311b;
+  --color-gold-950: #2b1d0f;
+
+  /* Nebula/Aurora Purples & Slate */
+  --color-luxury-slate: #f8fafc;
+  --color-luxury-card: rgba(255, 255, 255, 0.7);
+  --color-aurora-purple: #c084fc;
+  --color-aurora-cyan: #38bdf8;
+}
+
+/* Custom global styles for absolute luxury light theme */
+html, body {
+  background: 
+    radial-gradient(at 0% 0%, rgba(224, 242, 254, 0.45) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, rgba(254, 243, 199, 0.45) 0px, transparent 50%),
+    radial-gradient(at 50% 100%, rgba(243, 232, 255, 0.45) 0px, transparent 50%),
+    #faf9f6; /* Beautiful off-white / alabaster base */
+  color: #1e293b;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  min-height: 100vh;
+}
+
+/* Glassmorphism utility presets - Light Premium Edition */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 
+    0 4px 30px rgba(0, 0, 0, 0.015),
+    inset 0 1px 2px rgba(255, 255, 255, 0.9),
+    0 10px 40px -10px rgba(100, 116, 139, 0.08);
+}
+
+.glass-panel-light {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 
+    inset 0 1px 1.5px rgba(255, 255, 255, 0.8),
+    0 8px 30px -12px rgba(100, 116, 139, 0.05);
+}
+
+.glass-panel-hover {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-panel-hover:hover {
+  background: rgba(255, 255, 255, 0.85);
+  border-color: rgba(191, 161, 95, 0.45); /* Elegant gold frame on hover */
+  box-shadow: 
+    0 20px 40px -15px rgba(191, 161, 95, 0.12),
+    0 0 25px rgba(191, 161, 95, 0.04);
+  transform: translateY(-2px);
+}
+
+/* Gold Gradient text custom */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #a38247 0%, #bfa15f 50%, #705322 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Luxury Royal/Stripe Gradient Text */
+.premium-gradient-text {
+  background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 40%, #bfa15f 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Aurora background animate-pulsate for the light theme background mesh */
+@keyframes aurora-pulsate-light {
+  0% { transform: translate(0px, 0px) scale(1); filter: blur(60px); }
+  33% { transform: translate(40px, -40px) scale(1.15); filter: blur(80px); }
+  66% { transform: translate(-30px, 30px) scale(0.9); filter: blur(70px); }
+  100% { transform: translate(0px, 0px) scale(1); filter: blur(60px); }
+}
+
+.animate-aurora-1 {
+  animation: aurora-pulsate-light 16s infinite ease-in-out alternate;
+}
+
+.animate-aurora-2 {
+  animation: aurora-pulsate-light 20s infinite ease-in-out alternate-reverse;
+}
+
+/* Custom Scrollbar for Light Theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(191, 161, 95, 0.25);
+  border-radius: 9999px;
+  border: 2px solid #f1f5f9;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(191, 161, 95, 0.5);
+}

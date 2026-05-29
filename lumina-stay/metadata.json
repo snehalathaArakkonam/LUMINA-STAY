@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Stay",
+  "description": "Ultra-premium luxury hotel booking with glassmorphic designs, aurora gradients, and immersive travel experiences.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
