@@ -1,6 +1,2 @@
 # LUMINA-STAY
-<<<<<<< HEAD
-YGBCDIGBIK
-=======
-oiuy
->>>>>>> 01f19c8c2f90e926449f7fd7c957437ab5f6e921
+
